@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T23:00:17.744Z",
+  "generated": "2026-12-03T00:00:19.223Z",
   "period": "03–31 Dis 2026",
   "quota": {
     "monthly": {
@@ -25,52 +25,52 @@
     }
   ],
   "stats": {
-    "streams": 25653,
-    "models": 12,
-    "tools": 56400,
+    "streams": 13535,
+    "models": 11,
+    "tools": 42346,
     "toolKinds": 11,
-    "sessions": 834,
-    "loops": 26883
+    "sessions": 780,
+    "loops": 14453
   },
   "models": [
     {
       "name": "opencode-go · deepseek-v4-flash",
-      "value": 16472,
+      "value": 8064,
       "color": "#7c3aed"
     },
     {
-      "name": "opencode · deepseek-v4-flash-free",
-      "value": 3068,
+      "name": "afiqstore · deepseek-v4-pro",
+      "value": 2533,
       "color": "#4f46e5"
     },
     {
-      "name": "afiqstore · deepseek-v4-pro",
-      "value": 2531,
-      "color": "#3b82f6"
-    },
-    {
       "name": "opencode · big-pickle",
-      "value": 1542,
-      "color": "#0ea5a4"
+      "value": 625,
+      "color": "#3b82f6"
     },
     {
       "name": "opencode-go · gpt-5.6-luna",
       "value": 547,
-      "color": "#10b981"
+      "color": "#0ea5a4"
     },
     {
       "name": "opencode-zen · big-pickle",
       "value": 521,
-      "color": "#f59e0b"
+      "color": "#10b981"
     },
     {
       "name": "opencode-go · ox-alpha-free",
       "value": 494,
-      "color": "#ef4444"
+      "color": "#f59e0b"
     },
     {
       "name": "afiqstore · minimax-m3",
       "value": 332,
+      "color": "#ef4444"
+    },
+    {
+      "name": "opencode · deepseek-v4-flash-free",
+      "value": 280,
       "color": "#ec4899"
     },
     {
@@ -79,75 +79,70 @@
       "color": "#14b8a6"
     },
     {
-      "name": "groq · llama-3.3-70b-versatile",
-      "value": 4,
-      "color": "#8b5cf6"
-    },
-    {
       "name": "afiqstore · glm-5.3",
       "value": 3,
-      "color": "#22c55e"
+      "color": "#8b5cf6"
     },
     {
       "name": "afiqstore · kimi-k3",
       "value": 2,
-      "color": "#64748b"
+      "color": "#22c55e"
     }
   ],
   "tools": [
     {
       "name": "bash",
-      "value": 36528,
+      "value": 27777,
       "color": "#ef4444"
     },
     {
       "name": "external_directory",
-      "value": 6332,
+      "value": 5022,
       "color": "#0ea5a4"
     },
     {
       "name": "read",
-      "value": 5147,
+      "value": 4024,
       "color": "#3b82f6"
     },
     {
       "name": "edit",
-      "value": 4705,
+      "value": 2432,
       "color": "#f59e0b"
     },
     {
       "name": "grep",
-      "value": 1250,
+      "value": 941,
       "color": "#8b5cf6"
     },
     {
-      "name": "webfetch",
-      "value": 674,
-      "color": "#22c55e"
-    },
-    {
       "name": "glob",
-      "value": 648,
+      "value": 633,
       "color": "#94a3b8"
     },
     {
       "name": "task",
-      "value": 589,
+      "value": 587,
       "color": "#6366f1"
     },
     {
+      "name": "webfetch",
+      "value": 563,
+      "color": "#22c55e"
+    },
+    {
       "name": "todowrite",
-      "value": 370,
+      "value": 256,
       "color": "#ec4899"
     },
     {
       "name": "websearch",
-      "value": 129,
+      "value": 84,
       "color": "#14b8a6"
     },
     {
       "name": "skill",
-      "value": 28,
+      "value": 27,
       "color": "#f97316"
     }
   ],
