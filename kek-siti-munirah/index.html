@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Dapur Kek Siti Munirah — Kek buatan sendiri yang dibuat dengan penuh kasih. Tempah kek lapis, red velvet, brownies & kek birthday custom." />
+  <title>Dapur Kek Siti Munirah — Kek Homemade Penuh Kasih</title>
+  <link rel="stylesheet" href="style.css" />
+  <!--
+    NOTA UNTUK PEMILIK (Siti Munirah binti Sulaiman):
+    - Semua ilustrasi kek kini guna SVG/CSS inline (tiada foto sebenar & tiada internet).
+    - Untuk ganti dengan foto sebenar nanti:
+      1) Letakkan gambar dalam folder "assets" (contoh: assets/kek-lapis.jpg).
+      2) Ganti elemen <div class="cake-art"> ... </div> dengan <img src="assets/kek-lapis.jpg" alt="...">.
+    - Nombor WhatsApp (60123456789) ditukar dalam fail "script.js" — cari WHATSAPP_NUMBER.
+  -->
+</head>
+<body>
+
+  <!-- ============ NAVBAR (sticky) ============ -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#utama" class="brand" aria-label="Dapur Kek Siti Munirah — ke Utama">
+        <span class="brand-icon" aria-hidden="true">🧁</span>
+        <span class="brand-text">
+          <strong>Dapur Kek</strong>
+          <em>Siti Munirah</em>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Menu utama">
+        <a href="#utama" class="nav-link active">Utama</a>
+        <a href="#tentang" class="nav-link">Tentang</a>
+        <a href="#menu" class="nav-link">Menu</a>
+        <a href="#galeri" class="nav-link">Galeri</a>
+        <a href="#testimoni" class="nav-link">Testimoni</a>
+        <a href="#tempah" class="nav-link nav-cta">Tempah</a>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Buka menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="utama">
+      <div class="hero-inner">
+        <div class="hero-text reveal">
+          <p class="hero-eyebrow">🍰 Kek Homemade · Dibuat dengan Penuh Kasih</p>
+          <h1>Setiap Kek, <span class="accent">Sepotong</span> Kegembiraan</h1>
+          <p class="hero-sub">
+            Dari dapur kami ke meja anda — kek segar buatan sendiri, guna bahan berkualiti
+            dan resipi turun-temurun. Bakar ikut tempahan, bukan stok lama.
+          </p>
+          <div class="hero-actions">
+            <a href="#tempah" class="btn btn-primary">Tempah Sekarang</a>
+            <a href="#menu" class="btn btn-ghost">Lihat Menu</a>
+          </div>
+          <ul class="hero-points">
+            <li><span aria-hidden="true">✅</span> Bahan segar setiap hari</li>
+            <li><span aria-hidden="true">✅</span> Tiada pengawet</li>
+            <li><span aria-hidden="true">✅</span> Boleh custom design</li>
+          </ul>
+        </div>
+
+        <div class="hero-art reveal" aria-hidden="true">
+          <!-- ILUSTRASI SVG: Kek utama. Ganti dengan foto sebenar nanti di sini. -->
+          <svg viewBox="0 0 300 300" class="hero-cake" role="img" aria-label="Ilustrasi kek tiga tingkat">
+            <circle cx="150" cy="150" r="138" fill="#f6e7d3" />
+            <ellipse cx="150" cy="262" rx="120" ry="20" fill="#c99a72" />
+            <rect x="70" y="200" width="160" height="60" rx="10" fill="#b76e79" />
+            <rect x="82" y="150" width="136" height="54" rx="10" fill="#f4d7dd" />
+            <rect x="95" y="105" width="110" height="50" rx="10" fill="#e8a0b4" />
+            <path d="M70 210 q-8 30 8 50 q-18 -22 2 -50 Z" fill="#f6e7d3" />
+            <path d="M98 160 q-8 26 8 44 q-16 -20 2 -44 Z" fill="#e8a0b4" />
+            <path d="M114 115 q-8 24 8 40 q-15 -18 2 -40 Z" fill="#f6e7d3" />
+            <circle cx="150" cy="98" r="10" fill="#d94f6a" />
+            <rect x="146" y="68" width="8" height="26" rx="4" fill="#7b4a2d" />
+            <g fill="#5b3a29">
+              <rect x="132" y="78" width="3" height="10" rx="1.5" />
+              <rect x="140" y="74" width="3" height="10" rx="1.5" />
+              <rect x="158" y="74" width="3" height="10" rx="1.5" />
+              <rect x="166" y="78" width="3" height="10" rx="1.5" />
+            </g>
+            <g fill="#fff" opacity="0.85">
+              <circle cx="120" cy="180" r="2.5" /><circle cx="150" cy="175" r="2.5" />
+              <circle cx="178" cy="182" r="2.5" /><circle cx="135" cy="205" r="2.5" />
+              <circle cx="168" cy="205" r="2.5" />
+            </g>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TENTANG ============ -->
+    <section class="about section" id="tentang">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-art reveal" aria-hidden="true">
+            <svg viewBox="0 0 300 300" class="about-cake" role="img" aria-label="Ilustrasi tukang masak dengan kek">
+              <circle cx="150" cy="150" r="138" fill="#fdf1e6" />
+              <circle cx="150" cy="120" r="48" fill="#f2c4a0" />
+              <path d="M104 150 a46 60 0 0 1 92 0 Z" fill="#f2c4a0" />
+              <path d="M104 122 a46 30 0 0 1 92 0 Z" fill="#5b3a29" />
+              <circle cx="128" cy="118" r="4" fill="#3b2415" />
+              <circle cx="172" cy="118" r="4" fill="#3b2415" />
+              <path d="M142 132 q8 8 16 0" stroke="#3b2415" stroke-width="3" fill="none" stroke-linecap="round" />
+              <path d="M120 160 q30 -8 60 0" stroke="#d99" stroke-width="2" fill="none" />
+              <rect x="60" y="200" width="180" height="14" rx="7" fill="#fff" />
+              <rect x="90" y="212" width="120" height="70" rx="8" fill="#e8a0b4" />
+              <path d="M90 226 q-10 20 4 34 q-14 -16 2 -34 Z" fill="#f6e7d3" />
+              <rect x="150" y="196" width="8" height="18" rx="3" fill="#7b4a2d" />
+              <circle cx="178" cy="196" r="8" fill="#d94f6a" />
+            </svg>
+          </div>
+
+          <div class="about-text reveal">
+            <h2>Tentang <span class="accent">Dapur Kami</span></h2>
+            <p class="lead">
+              Assalamualaikum &amp; salam sejahtera! Saya <strong>Siti Munirah binti Sulaiman</strong>,
+              pengasas dan pembuat kek di sebalik Dapur Kek Siti Munirah.
+            </p>
+            <p>
+              Semuanya bermula dari dapur kecil di rumah — membakar untuk keluarga dan jiran tetangga.
+              Dari situlah tercetusnya minat mendalam untuk menghasilkan kek buatan sendiri yang bukan
+              sahaja sedap, malah membawa kenangan dan kegembiraan kepada setiap orang yang menikmatinya.
+            </p>
+            <p>
+              Setiap kek kami dibakar <strong>ikut tempahan</strong>, menggunakan bahan-bahan segar tanpa
+              pengawet, dan disiapkan dengan penuh kasih sayang. Tiada kek stok lama — setiap potong
+              dijamin lembut, wangi, dan segar.
+            </p>
+            <div class="about-features">
+              <div class="feature"><span>🥚</span><p><strong>Bahan Segar</strong> Telur &amp; mentega terpilih</p></div>
+              <div class="feature"><span>🤲</span><p><strong>Buatan Tangan</strong> Setiap lapis dibakar teliti</p></div>
+              <div class="feature"><span>🎂</span><p><strong>Custom</strong> Reka bentuk ikut citarasa anda</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MENU / KATALOG ============ -->
+    <section class="menu section" id="menu">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Menu <span class="accent">Kek Kami</span></h2>
+          <p>Pilihan kek yang sentiasa mendapat sambutan. Harga adalah anggaran — hubungi kami untuk harga tepat ikut saiz &amp; design.</p>
+        </div>
+        <div class="menu-grid" id="menuGrid">
+          <!-- Kad menu dijana oleh script.js dari data CAKES -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ GALERI ============ -->
+    <section class="gallery section" id="galeri">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Galeri <span class="accent">Kami</span></h2>
+          <p>Sepintas lalu hasil kerja kami. <em>(Ilustrasi contoh — akan diganti dengan foto sebenar.)</em></p>
+        </div>
+        <div class="gallery-grid" id="galleryGrid">
+          <!-- Kad galeri dijana oleh script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONI ============ -->
+    <section class="testimoni section" id="testimoni">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Kata <span class="accent">Pelanggan</span></h2>
+          <p class="testimoni-note">
+            <em>Nota: Testimoni di bawah adalah contoh dan boleh ditukar dengan testimoni sebenar pelanggan anda.</em>
+          </p>
+        </div>
+        <div class="testi-grid">
+          <figure class="testi-card reveal">
+            <div class="stars" aria-label="5 bintang">★★★★★</div>
+            <blockquote>"Kek Lapis Sarawak memang padu! Lapisan kemas, rasa tak muak. Semua tetamu rumah bertanya siapa buat."</blockquote>
+            <figcaption><strong>Nor Aisyah</strong> · Shah Alam</figcaption>
+          </figure>
+          <figure class="testi-card reveal">
+            <div class="stars" aria-label="5 bintang">★★★★★</div>
+            <blockquote>"Tempah kek birthday custom untuk anak. Design cantik ikut tema, rasa pun sedap sangat. Terbaik!"</blockquote>
+            <figcaption><strong>Mohd Faiz</strong> · Kuala Lumpur</figcaption>
+          </figure>
+          <figure class="testi-card reveal">
+            <div class="stars" aria-label="5 bintang">★★★★★</div>
+            <blockquote>"Chocolate moist dia lembut &amp; lembap, coklatnya rasa premium. Anak-anak pun minta lagi."</blockquote>
+            <figcaption><strong>Puan Hawa</strong> · Putrajaya</figcaption>
+          </figure>
+          <figure class="testi-card reveal">
+            <div class="stars" aria-label="5 bintang">★★★★★</div>
+            <blockquote>"Servis mesra, harga berpatutan, dan kek sampai on time. Memang recommended untuk majlis!"</blockquote>
+            <figcaption><strong>Encik Rashid</strong> · Seremban</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BORANG TEMPAHAN ============ -->
+    <section class="booking section" id="tempah">
+      <div class="container">
+        <div class="booking-card reveal">
+          <div class="booking-info">
+            <h2>Tempah <span class="accent">Kek Anda</span></h2>
+            <p>Isi borang di bawah, kami akan balas secepat mungkin melalui WhatsApp untuk sahkan tempahan anda.</p>
+            <ul class="booking-steps">
+              <li><span>1</span> Pilih jenis kek &amp; saiz</li>
+              <li><span>2</span> Pilih tarikh ambil</li>
+              <li><span>3</span> Hantar via WhatsApp</li>
+            </ul>
+          </div>
+
+          <form id="orderForm" class="order-form" novalidate>
+            <div class="field">
+              <label for="nama">Nama Penuh <span class="req">*</span></label>
+              <input type="text" id="nama" name="nama" placeholder="cth: Siti Munirah" autocomplete="name" required />
+              <small class="err" id="err-nama"></small>
+            </div>
+
+            <div class="field">
+              <label for="telefon">No. Telefon <span class="req">*</span></label>
+              <input type="tel" id="telefon" name="telefon" placeholder="cth: 0123456789" autocomplete="tel" required />
+              <small class="err" id="err-telefon"></small>
+            </div>
+
+            <div class="field">
+              <label for="jenisKek">Jenis Kek <span class="req">*</span></label>
+              <select id="jenisKek" name="jenisKek" required>
+                <option value="">— Pilih jenis kek —</option>
+                <!-- Pilihan dijana oleh script.js dari data CAKES -->
+              </select>
+              <small class="err" id="err-jenisKek"></small>
+            </div>
+
+            <div class="field">
+              <label for="saiz">Saiz</label>
+              <select id="saiz" name="saiz">
+                <option value="S (0.5kg)">S (0.5kg)</option>
+                <option value="M (1kg)" selected>M (1kg)</option>
+                <option value="L (1.5kg)">L (1.5kg)</option>
+                <option value="XL (2kg)">XL (2kg)</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="tarikh">Tarikh Ambil</label>
+              <input type="date" id="tarikh" name="tarikh" />
+            </div>
+
+            <div class="field field-full">
+              <label for="catatan">Catatan (design, tema, alahan, dll.)</label>
+              <textarea id="catatan" name="catatan" rows="3" placeholder="cth: Tema biru + emas untuk birthday anak, tulis 'Happy Birthday Adam'"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block" id="submitBtn">
+              💬 Hantar Tempahan via WhatsApp
+            </button>
+            <p class="form-note">Menekan butang akan membuka WhatsApp dengan mesej tempahan anda yang telah diisi secara automatik.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#utama" class="brand">
+          <span class="brand-icon" aria-hidden="true">🧁</span>
+          <span class="brand-text"><strong>Dapur Kek</strong><em>Siti Munirah</em></span>
+        </a>
+        <p>Kek buatan sendiri, dibakar dengan penuh kasih. Tempahan dibuat melalui WhatsApp.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Pautan</h4>
+        <a href="#utama">Utama</a>
+        <a href="#menu">Menu</a>
+        <a href="#galeri">Galeri</a>
+        <a href="#tempah">Tempah</a>
+      </div>
+      <div class="footer-col">
+        <h4>Hubungi</h4>
+        <p>Pemilik: Siti Munirah binti Sulaiman</p>
+        <!-- GANTI pautan sosial di bawah dengan pautan sebenar -->
+        <div class="socials">
+          <a href="#" aria-label="Facebook">Facebook</a>
+          <a href="#" aria-label="Instagram">Instagram</a>
+          <a href="#" aria-label="TikTok">TikTok</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span id="year"></span> Dapur Kek Siti Munirah. Hak cipta terpelihara.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
