@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Dapur Donut Siti Munirah — Donut homemade segar, digoreng & disiapkan ikut tempahan. Glazed gula, coklat sprinkle, strawberi, matcha, biscoff, cheese, pandan gula melaka & kotak campur." />
+  <title>Dapur Donut Siti Munirah — Donut Segar, Manis Setiap Gigitan</title>
+  <link rel="stylesheet" href="style.css" />
+  <!--
+    NOTA UNTUK PEMILIK (Siti Munirah binti Sulaiman):
+    - Semua ilustrasi donut guna SVG/CSS inline (tiada foto sebenar & tiada internet).
+    - Untuk ganti dengan foto sebenar nanti:
+      1) Letakkan gambar dalam folder "assets" (contoh: assets/donut-glazed.jpg).
+      2) Ganti elemen <div class="donut-art"> ... </div> dengan <img src="assets/donut-glazed.jpg" alt="...">.
+    - Nombor WhatsApp (60123456789) ditukar dalam fail "script.js" — cari WHATSAPP_NUMBER.
+  -->
+</head>
+<body>
+
+  <!-- ============ NAVBAR (sticky) ============ -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#utama" class="brand" aria-label="Dapur Donut Siti Munirah — ke Utama">
+        <span class="brand-icon" aria-hidden="true">
+          <!-- Ikon donut mini SVG -->
+          <svg viewBox="0 0 32 32" width="32" height="32" role="img" aria-hidden="true">
+            <circle cx="16" cy="16" r="14" fill="#e8a15c"/>
+            <circle cx="16" cy="16" r="12" fill="#ff7ba6"/>
+            <circle cx="16" cy="16" r="4.5" fill="#fff6f0"/>
+            <g>
+              <rect x="7" y="11" width="6" height="2.2" rx="1.1" fill="#ffd166" transform="rotate(28 10 12)"/>
+              <rect x="20" y="10" width="6" height="2.2" rx="1.1" fill="#57d9a3" transform="rotate(-24 23 11)"/>
+              <rect x="14" y="4.5" width="6" height="2.2" rx="1.1" fill="#6db3f2" transform="rotate(88 17 5.6)"/>
+              <rect x="9" y="19" width="6" height="2.2" rx="1.1" fill="#b18cff" transform="rotate(-18 12 20)"/>
+              <rect x="19" y="21" width="6" height="2.2" rx="1.1" fill="#ff9a76" transform="rotate(14 22 22)"/>
+            </g>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>Dapur Donut</strong>
+          <em>Siti Munirah</em>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Menu utama">
+        <a href="#utama" class="nav-link active">Utama</a>
+        <a href="#tentang" class="nav-link">Tentang</a>
+        <a href="#menu" class="nav-link">Menu</a>
+        <a href="#galeri" class="nav-link">Galeri</a>
+        <a href="#testimoni" class="nav-link">Testimoni</a>
+        <a href="#tempah" class="nav-link nav-cta">Tempah</a>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Buka menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="utama">
+      <div class="hero-inner">
+        <div class="hero-text reveal">
+          <p class="hero-eyebrow">🍩 Donut Homemade · Digoreng Segar Ikut Tempahan</p>
+          <h1>Donut Segar, <span class="accent">Manis</span> Setiap Gigitan</h1>
+          <p class="hero-sub">
+            Lembut di dalam, gebu di luar, dan disiapkan dengan glaze &amp; sprinkle warna-warni
+            pilihan anda. Setiap donut kami digoreng segar mengikut tempahan — tiada stok lama,
+            hanya kesegaran dari dapur kami ke tangan anda.
+          </p>
+          <div class="hero-actions">
+            <a href="#tempah" class="btn btn-primary">Tempah Sekarang</a>
+            <a href="#menu" class="btn btn-ghost">Lihat Menu</a>
+          </div>
+          <ul class="hero-points">
+            <li><span class="point-dot" aria-hidden="true">✦</span> Digoreng segar setiap hari</li>
+            <li><span class="point-dot" aria-hidden="true">✦</span> Bahan pilihan, tanpa pengawet</li>
+            <li><span class="point-dot" aria-hidden="true">✦</span> Topping ikut citarasa anda</li>
+          </ul>
+        </div>
+
+        <div class="hero-art reveal" aria-hidden="true">
+          <!-- ILUSTRASI SVG: Donut strawberi beranimasi (sprinkle berputar + terapung). Ganti dengan foto sebenar di sini. -->
+          <svg viewBox="0 0 340 340" class="hero-donut" role="img" aria-label="Ilustrasi donut strawberi dengan sprinkle">
+            <!-- pinggan -->
+            <circle cx="170" cy="182" r="152" fill="#fff6f0"/>
+            <ellipse cx="170" cy="324" rx="118" ry="14" fill="#e2658e" opacity="0.16"/>
+            <!-- bayang donut -->
+            <ellipse cx="170" cy="318" rx="100" ry="16" fill="#5b3a29" opacity="0.12"/>
+            <!-- doh + frosting -->
+            <circle cx="170" cy="170" r="124" fill="#e8a15c"/>
+            <circle cx="170" cy="170" r="116" fill="#ff7ba6"/>
+            <!-- titisan frosting -->
+            <ellipse cx="92" cy="248" rx="15" ry="24" fill="#ff7ba6"/>
+            <ellipse cx="148" cy="276" rx="16" ry="26" fill="#ff7ba6"/>
+            <ellipse cx="236" cy="254" rx="15" ry="24" fill="#ff7ba6"/>
+            <ellipse cx="52" cy="180" rx="13" ry="20" fill="#ff7ba6"/>
+            <ellipse cx="288" cy="180" rx="13" ry="20" fill="#ff7ba6"/>
+            <ellipse cx="110" cy="292" rx="13" ry="20" fill="#ff7ba6"/>
+            <ellipse cx="212" cy="294" rx="13" ry="20" fill="#ff7ba6"/>
+            <!-- lubang -->
+            <circle cx="170" cy="170" r="42" fill="#fff6f0"/>
+            <circle cx="170" cy="170" r="42" fill="none" stroke="#e8a15c" stroke-width="6" opacity="0.55"/>
+            <!-- kilauan -->
+            <ellipse cx="118" cy="112" rx="30" ry="16" fill="#ffffff" opacity="0.4" transform="rotate(-32 118 112)"/>
+            <!-- sprinkle berputar -->
+            <g class="donut-spin">
+              <rect x="163" y="79.5" width="14" height="5" rx="2.5" fill="#ffd166" transform="rotate(90 170 82)"/>
+              <rect x="85" y="93.5" width="14" height="5" rx="2.5" fill="#57d9a3" transform="rotate(30 92 96)"/>
+              <rect x="241" y="93.5" width="14" height="5" rx="2.5" fill="#6db3f2" transform="rotate(-30 248 96)"/>
+              <rect x="55" y="147.5" width="14" height="5" rx="2.5" fill="#b18cff" transform="rotate(70 62 150)"/>
+              <rect x="271" y="147.5" width="14" height="5" rx="2.5" fill="#ff9a76" transform="rotate(-70 278 150)"/>
+              <rect x="73" y="207.5" width="14" height="5" rx="2.5" fill="#ffd166" transform="rotate(20 80 210)"/>
+              <rect x="253" y="207.5" width="14" height="5" rx="2.5" fill="#57d9a3" transform="rotate(-20 260 210)"/>
+              <rect x="101" y="249.5" width="14" height="5" rx="2.5" fill="#6db3f2" transform="rotate(-35 108 252)"/>
+              <rect x="225" y="249.5" width="14" height="5" rx="2.5" fill="#b18cff" transform="rotate(35 232 252)"/>
+              <rect x="143" y="265.5" width="14" height="5" rx="2.5" fill="#ff9a76" transform="rotate(12 150 268)"/>
+              <rect x="183" y="265.5" width="14" height="5" rx="2.5" fill="#ffd166" transform="rotate(-12 190 268)"/>
+              <rect x="103" y="117.5" width="14" height="5" rx="2.5" fill="#57d9a3" transform="rotate(55 110 120)"/>
+              <rect x="223" y="117.5" width="14" height="5" rx="2.5" fill="#ff9a76" transform="rotate(-55 230 120)"/>
+              <rect x="130" y="87.5" width="14" height="5" rx="2.5" fill="#b18cff" transform="rotate(20 137 90)"/>
+              <rect x="123" y="176.5" width="14" height="5" rx="2.5" fill="#6db3f2" transform="rotate(85 130 179)"/>
+            </g>
+          </svg>
+          <!-- percikan hiasan -->
+          <span class="spark s1" aria-hidden="true">✦</span>
+          <span class="spark s2" aria-hidden="true">✦</span>
+          <span class="spark s3" aria-hidden="true">✦</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- pembahagi gelombang -->
+    <div class="wave-divider wave-pink" aria-hidden="true">
+      <svg viewBox="0 0 1440 90" preserveAspectRatio="none">
+        <path d="M0,64 C240,96 480,18 720,40 C960,62 1200,96 1440,54 L1440,90 L0,90 Z" fill="#fff6f0"></path>
+      </svg>
+    </div>
+
+    <!-- ============ TENTANG ============ -->
+    <section class="about section" id="tentang">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-art reveal" aria-hidden="true">
+            <svg viewBox="0 0 320 320" class="about-donut" role="img" aria-label="Ilustrasi pembuat donut">
+              <circle cx="160" cy="160" r="148" fill="#fff1f5"/>
+              <circle cx="160" cy="128" r="52" fill="#f2c4a0"/>
+              <path d="M110 160 a52 62 0 0 1 100 0 Z" fill="#f2c4a0"/>
+              <path d="M110 130 a50 30 0 0 1 100 0 Z" fill="#3b2415"/>
+              <circle cx="138" cy="124" r="4.5" fill="#241808"/>
+              <circle cx="182" cy="124" r="4.5" fill="#241808"/>
+              <path d="M152 140 q8 8 16 0" stroke="#241808" stroke-width="3" fill="none" stroke-linecap="round"/>
+              <path d="M128 172 q32 -9 64 0" stroke="#e2658e" stroke-width="2.5" fill="none"/>
+              <rect x="66" y="212" width="188" height="16" rx="8" fill="#ffffff"/>
+              <rect x="98" y="226" width="124" height="76" rx="8" fill="#ff7ba6"/>
+              <!-- donut di hadapan apron -->
+              <circle cx="160" cy="240" r="46" fill="#e8a15c"/>
+              <circle cx="160" cy="240" r="41" fill="#ffb07a"/>
+              <circle cx="160" cy="240" r="14" fill="#fff6f0"/>
+              <g>
+                <rect x="128" y="226" width="9" height="3.5" rx="1.75" fill="#ffd166" transform="rotate(30 132 228)"/>
+                <rect x="182" y="228" width="9" height="3.5" rx="1.75" fill="#57d9a3" transform="rotate(-28 186 230)"/>
+                <rect x="148" y="268" width="9" height="3.5" rx="1.75" fill="#6db3f2" transform="rotate(12 152 270)"/>
+                <rect x="118" y="248" width="9" height="3.5" rx="1.75" fill="#b18cff" transform="rotate(-16 122 250)"/>
+                <rect x="192" y="252" width="9" height="3.5" rx="1.75" fill="#ff9a76" transform="rotate(18 196 254)"/>
+              </g>
+            </svg>
+          </div>
+
+          <div class="about-text reveal">
+            <h2>Tentang <span class="accent">Dapur Kami</span></h2>
+            <p class="lead">
+              Assalamualaikum &amp; salam sejahtera! Saya <strong>Siti Munirah binti Sulaiman</strong>,
+              pembuat donut di sebalik Dapur Donut Siti Munirah.
+            </p>
+            <p>
+              Semuanya bermula dari kuali kecil di dapur rumah — menggoreng donut untuk keluarga dan
+              jiran tetangga. Dari situlah lahirnya minat untuk menghasilkan donut buatan sendiri yang
+              bukan sahaja lembut dan sedap, malah ceria dan membawa senyuman kepada setiap yang menjamahnya.
+            </p>
+            <p>
+              Setiap donut kami <strong>digoreng segar mengikut tempahan</strong> — bukan stok lama.
+              Kami guna bahan-bahan pilihan, tanpa pengawet, dan siap dengan glaze serta topping pilihan
+              anda. Setiap gigitan dijamin gebu, lembut dan penuh kasih sayang.
+            </p>
+            <div class="about-features">
+              <div class="feature"><span aria-hidden="true">🥚</span><p><strong>Bahan Segar</strong> Tepung &amp; bahan terpilih</p></div>
+              <div class="feature"><span aria-hidden="true">🍩</span><p><strong>Segar &amp; Gebu</strong> Digoreng ikut tempahan</p></div>
+              <div class="feature"><span aria-hidden="true">🎨</span><p><strong>Topping Pilihan</strong> Glaze &amp; sprinkle ikut citarasa</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MENU / KATALOG ============ -->
+    <section class="menu section" id="menu">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Menu <span class="accent">Donut Kami</span></h2>
+          <p>Pilihan donut yang sentiasa mendapat sambutan. Harga adalah anggaran — hubungi kami untuk harga tepat ikut kuantiti.</p>
+        </div>
+        <div class="menu-grid" id="menuGrid">
+          <!-- Kad menu dijana oleh script.js dari data DONUTS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ GALERI ============ -->
+    <section class="gallery section" id="galeri">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Galeri <span class="accent">Kami</span></h2>
+          <p>Sepintas lalu hasil kerja kami. <em>(Ilustrasi contoh — akan diganti dengan foto sebenar.)</em></p>
+        </div>
+        <div class="gallery-grid" id="galleryGrid">
+          <!-- Kad galeri dijana oleh script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONI ============ -->
+    <section class="testimoni section" id="testimoni">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Kata <span class="accent">Pelanggan</span></h2>
+          <p class="testimoni-note">
+            <em>Nota: Testimoni di bawah adalah contoh dan boleh ditukar dengan testimoni sebenar pelanggan anda.</em>
+          </p>
+        </div>
+        <div class="testi-grid">
+          <figure class="testi-card reveal">
+            <div class="stars" aria-label="5 bintang">★★★★★</div>
+            <blockquote>"Donut glazed dia lembut sangat, gula tu tak manis sangat. Sekali gigit terus nak lagi!"</blockquote>
+            <figcaption><strong>Nor Aisyah</strong> · Shah Alam</figcaption>
+          </figure>
+          <figure class="testi-card reveal">
+            <div class="stars" aria-label="5 bintang">★★★★★</div>
+            <blockquote>"Tempah kotak campur untuk anak-anak. Semua flavour sedap, sprinkle warna-warni memang cantik!"</blockquote>
+            <figcaption><strong>Mohd Faiz</strong> · Kuala Lumpur</figcaption>
+          </figure>
+          <figure class="testi-card reveal">
+            <div class="stars" aria-label="5 bintang">★★★★★</div>
+            <blockquote>"Donut strawberi dia fresh, glaze tak muak. Sesuai sangat untuk minum petang."</blockquote>
+            <figcaption><strong>Puan Hawa</strong> · Putrajaya</figcaption>
+          </figure>
+          <figure class="testi-card reveal">
+            <div class="stars" aria-label="5 bintang">★★★★★</div>
+            <blockquote>"Servis mesra, donut sampai on time dan masih segar. Recommended untuk majlis &amp; kenduri!"</blockquote>
+            <figcaption><strong>Encik Rashid</strong> · Seremban</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BORANG TEMPAHAN ============ -->
+    <section class="booking section" id="tempah">
+      <div class="container">
+        <div class="booking-card reveal">
+          <div class="booking-info">
+            <h2>Tempah <span class="accent">Donut Anda</span></h2>
+            <p>Isi borang di bawah, kami akan balas secepat mungkin melalui WhatsApp untuk sahkan tempahan anda.</p>
+            <ul class="booking-steps">
+              <li><span>1</span> Pilih jenis donut &amp; kuantiti</li>
+              <li><span>2</span> Pilih tarikh ambil</li>
+              <li><span>3</span> Hantar via WhatsApp</li>
+            </ul>
+          </div>
+
+          <form id="orderForm" class="order-form" novalidate>
+            <div class="field">
+              <label for="nama">Nama Penuh <span class="req">*</span></label>
+              <input type="text" id="nama" name="nama" placeholder="cth: Siti Munirah" autocomplete="name" required />
+              <small class="err" id="err-nama"></small>
+            </div>
+
+            <div class="field">
+              <label for="telefon">No. Telefon <span class="req">*</span></label>
+              <input type="tel" id="telefon" name="telefon" placeholder="cth: 0123456789" autocomplete="tel" required />
+              <small class="err" id="err-telefon"></small>
+            </div>
+
+            <div class="field">
+              <label for="jenisDonut">Jenis Donut <span class="req">*</span></label>
+              <select id="jenisDonut" name="jenisDonut" required>
+                <option value="">— Pilih jenis donut —</option>
+                <!-- Pilihan dijana oleh script.js dari data DONUTS -->
+              </select>
+              <small class="err" id="err-jenisDonut"></small>
+            </div>
+
+            <div class="field">
+              <label for="kuantiti">Kuantiti / Kotak</label>
+              <select id="kuantiti" name="kuantiti">
+                <option value="1 biji" selected>1 biji</option>
+                <option value="2 biji">2 biji</option>
+                <option value="3 biji">3 biji</option>
+                <option value="4 biji">4 biji</option>
+                <option value="Kotak 6 biji">Kotak 6 biji</option>
+                <option value="Kotak 12 biji">Kotak 12 biji</option>
+                <option value="Lain-lain (nyatakan)">Lain-lain (nyatakan dalam catatan)</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="tarikh">Tarikh Ambil</label>
+              <input type="date" id="tarikh" name="tarikh" />
+            </div>
+
+            <div class="field field-full">
+              <label for="catatan">Catatan (flavour, jumlah, alahan, dll.)</label>
+              <textarea id="catatan" name="catatan" rows="3" placeholder="cth: Nak campur 2 jenis donut, tanpa kacang, ambil petang"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block" id="submitBtn">
+              💬 Hantar Tempahan via WhatsApp
+            </button>
+            <p class="form-note">Menekan butang akan membuka WhatsApp dengan mesej tempahan anda yang telah diisi secara automatik.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- pembahagi gelombang ke footer -->
+  <div class="wave-divider wave-pink-2" aria-hidden="true">
+    <svg viewBox="0 0 1440 90" preserveAspectRatio="none">
+      <path d="M0,64 C240,96 480,18 720,40 C960,62 1200,96 1440,54 L1440,90 L0,90 Z" fill="#3b2415"></path>
+    </svg>
+  </div>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#utama" class="brand">
+          <span class="brand-icon" aria-hidden="true">🍩</span>
+          <span class="brand-text"><strong>Dapur Donut</strong><em>Siti Munirah</em></span>
+        </a>
+        <p>Donut buatan sendiri, digoreng segar dengan penuh kasih. Tempahan dibuat melalui WhatsApp.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Pautan</h4>
+        <a href="#utama">Utama</a>
+        <a href="#menu">Menu</a>
+        <a href="#galeri">Galeri</a>
+        <a href="#tempah">Tempah</a>
+      </div>
+      <div class="footer-col">
+        <h4>Hubungi</h4>
+        <p>Pemilik: Siti Munirah binti Sulaiman</p>
+        <!-- GANTI pautan sosial di bawah dengan pautan sebenar -->
+        <div class="socials">
+          <a href="#" aria-label="Facebook">Facebook</a>
+          <a href="#" aria-label="Instagram">Instagram</a>
+          <a href="#" aria-label="TikTok">TikTok</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span id="year"></span> Dapur Donut Siti Munirah. Hak cipta terpelihara.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

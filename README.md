@@ -18,5 +18,6 @@ This is a demo repo where projects are being cast here
 | Parameswara | `parameswara/` | Static (Game interaktif SugarCube/Twine) |
 | Dapur Kek Siti Munirah | `kek-siti-munirah/` | Static (laman kek homemade + tempahan WhatsApp) |
 | Dapur Muffin Siti Munirah | `muffin-siti-munirah/` | Static (laman muffin homemade + tempahan WhatsApp) |
+| Dapur Donut Siti Munirah | `donut-siti-munirah/` | Static (laman donut homemade + tempahan WhatsApp) |
 
 Semua demo berjalan sepenuhnya dalam pelayar (static). `signature-stamp-app` memproses PDF secara client-side dengan pdf.js (preview) dan pdf-lib (embed tandatangan) — tiada server diperlukan.
