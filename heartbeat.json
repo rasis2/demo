@@ -1,8 +1,8 @@
 {
   "ok": true,
-  "ts_local": "2027-01-02 08:00:02 +0800",
-  "ts_utc": "2027-01-02T00:00:02Z",
-  "epoch": 1798848002,
+  "ts_local": "2027-01-02 08:30:02 +0800",
+  "ts_utc": "2027-01-02T00:30:02Z",
+  "epoch": 1798849802,
   "host": "DESKTOP-RBBSSIB",
   "gateway": "process+telegram ok"
 }
